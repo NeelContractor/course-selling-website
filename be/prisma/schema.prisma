@@ -11,6 +11,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+  //@ts-ignore
   url      = env("DATABASE_URL")
 }
 
