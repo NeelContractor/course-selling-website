@@ -9,7 +9,7 @@ export default defineConfig({
   },
   datasource: {
     db: {
-      url: process.env.DATABASE_URL, // Prisma migrate reads it from here
+      url: process.env.DATABASE_URL,
     },
   },
 });
